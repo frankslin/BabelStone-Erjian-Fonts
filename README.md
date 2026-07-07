@@ -108,14 +108,14 @@ simplified forms; the rest of the sentence renders identically in both fonts.
 
 - Upstream: https://www.babelstone.co.uk/Fonts/Erjian.html
 - Upstream version: Erjian 1 v1.1.6 / Erjian 2 v1.1.12 (September 1, 2023)
-- Font license: see `LICENSE` (free for personal/commercial use; web hosting permitted)
-- Package scripts license: MIT
+- Font license: see `THIRD_PARTY_LICENSES.md` (free for personal/commercial use; web hosting permitted)
+- Package scripts license: MIT (see `LICENSE`)
 - Generated woff2 chunks: 338 (169 per variant)
 
 - 上游來源：https://www.babelstone.co.uk/Fonts/Erjian.html
 - 上游版本：Erjian 1 v1.1.6 ／ Erjian 2 v1.1.12（2023 年 9 月 1 日）
-- 字型授權：見 `LICENSE`（可免費用於個人或商業用途，允許網頁託管）
-- 打包腳本授權：MIT
+- 字型授權：見 `THIRD_PARTY_LICENSES.md`（可免費用於個人或商業用途，允許網頁託管）
+- 打包腳本授權：MIT（見 `LICENSE`）
 - 產生的 woff2 切片數：338（每個變體 169 個）
 
 ## Rebuilding / 重新建置

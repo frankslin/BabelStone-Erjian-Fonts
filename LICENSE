@@ -1,5 +1,28 @@
-BabelStone Erjian is free to download and use for personal or commercial purposes. A WOFF version of the font is also available to download. If you wish, you may freely host the WOFF file on your website in order to display BabelStone Erjian characters on your website without users needing to actively install the font.
+MIT License
 
-For use on your computer or mobile device please download and install the TTF file. The WOFF and WOFF2 files are for web use only, and are not required by most users.
+Copyright (c) 2026 Frank Lin
 
-https://www.babelstone.co.uk/Fonts/Erjian.html
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+This MIT license applies to the packaging scripts (`build.py`) and generated
+CSS in this repository. The bundled font files (`fonts/`, `src/`) are
+BabelStone Erjian 1 & 2 by Andrew West, distributed under their own terms —
+see `THIRD_PARTY_LICENSES.md`.

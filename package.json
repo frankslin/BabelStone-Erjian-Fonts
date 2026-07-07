@@ -2,14 +2,15 @@
   "name": "@free-fonts/erjian-webfonts",
   "version": "1.0.0",
   "description": "Chunked woff2 webfonts for BabelStone Erjian 1 & 2 (二簡字).",
-  "license": "SEE LICENSE IN LICENSE",
+  "license": "MIT",
   "main": "erjian.css",
   "style": "erjian.css",
   "files": [
     "erjian.css",
     "fonts",
     "README.md",
-    "LICENSE"
+    "LICENSE",
+    "THIRD_PARTY_LICENSES.md"
   ],
   "repository": {
     "type": "git",
