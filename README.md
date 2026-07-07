@@ -10,6 +10,24 @@ BabelStone Erjian 1 及 Erjian 2（二簡字）字型。
 <link rel="stylesheet" href="./erjian.css">
 ```
 
+Or load it straight from a CDN once the package is published to npm:
+
+或在套件發布到 npm 後，直接透過 CDN 載入：
+
+```html
+<!-- jsDelivr -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@free-fonts/babelstone-erjian/erjian.css">
+
+<!-- unpkg -->
+<link rel="stylesheet" href="https://unpkg.com/@free-fonts/babelstone-erjian/erjian.css">
+```
+
+Pin a version for production use (e.g. `@free-fonts/babelstone-erjian@1.0.0/erjian.css`)
+so the CDN doesn't silently serve a newer release.
+
+正式環境建議鎖定版本號（例如 `@free-fonts/babelstone-erjian@1.0.0/erjian.css`），
+避免 CDN 之後悄悄改用較新版本。
+
 ```css
 body {
   font-family: 'BabelStone Erjian 1', sans-serif;
