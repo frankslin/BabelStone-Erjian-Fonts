@@ -3,10 +3,10 @@
   "version": "1.0.0",
   "description": "Chunked woff2 webfonts for BabelStone Erjian 1 & 2 (二簡字).",
   "license": "SEE LICENSE IN LICENSE",
-  "main": "babelstone-erjian.css",
-  "style": "babelstone-erjian.css",
+  "main": "erjian.css",
+  "style": "erjian.css",
   "files": [
-    "babelstone-erjian.css",
+    "erjian.css",
     "fonts",
     "README.md",
     "LICENSE"

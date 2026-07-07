@@ -30,7 +30,7 @@ CHUNK_SIZE = 0x100  # 256 codepoints per chunk; matches Google's Noto CJK approa
 ROOT      = Path(__file__).parent
 SRC_DIR   = ROOT / "src"
 FONTS_DIR = ROOT / "fonts"
-CSS_PATH  = ROOT / "babelstone-erjian.css"
+CSS_PATH  = ROOT / "erjian.css"
 
 FONT_VARIANTS = {
     "erjian1": {
