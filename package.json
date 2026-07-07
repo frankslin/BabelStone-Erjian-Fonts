@@ -1,0 +1,27 @@
+{
+  "name": "@free-fonts/erjian-webfonts",
+  "version": "1.0.0",
+  "description": "Chunked woff2 webfonts for BabelStone Erjian 1 & 2 (二簡字).",
+  "license": "SEE LICENSE IN LICENSE",
+  "main": "babelstone-erjian.css",
+  "style": "babelstone-erjian.css",
+  "files": [
+    "babelstone-erjian.css",
+    "fonts",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/frankslin/BabelStone-Erjian-Fonts.git"
+  },
+  "keywords": [
+    "font",
+    "webfont",
+    "woff2",
+    "cjk",
+    "erjian",
+    "二简字",
+    "unicode-range"
+  ]
+}
